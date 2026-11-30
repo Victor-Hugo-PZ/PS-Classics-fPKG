@@ -13,7 +13,7 @@ Get the package for your system from the [Releases](https://github.com/Victor-Hu
 | macOS (Apple Silicon) | `…macOS-arm64.zip` | Install Wine + winetricks with Homebrew, open the app (see below), press **Wine setup** once. |
 | macOS (Intel) | `…macOS-x64.zip` | Same as above. |
 
-**Windows, first launch:** the app is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Choose **More info › Run anyway**. (A free certificate from the SignPath Foundation was requested in November 2026 and declined because the project is still small; the request can be made again when the project is better known.)
+**Windows, first launch:** the app is not code-signed yet, so Windows SmartScreen may show "Windows protected your PC" and block the app. This is expected and does not mean the app is harmful. To open it, click **More info**, then **Run anyway**. To avoid the warning for the whole zip, right-click the `.zip` before extracting it, open **Properties** and tick **Unblock**, then extract it. (A free certificate from the SignPath Foundation was requested in November 2026 and declined because the project is still small; the request can be made again when the project is better known.)
 
 All versions share the same build code (`Shared/PSClassics.Core`), so they produce the same packages, and have the same screens.
 
