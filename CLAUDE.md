@@ -124,6 +124,8 @@ dotnet run --project CrossPlatform/PSClassicsfPKGBuilder
 
 Notas: o `cue2toc` grava **dois** arquivos (`<bin>.TOC`, usado no pacote, e `<bin>.cu2`); roda numa pasta temporária. TIFF não é aceito (Skia não decodifica); WebP sim.
 
+**Assinatura no Windows:** o `.exe` não é assinado, então o SmartScreen avisa na primeira execução (README explica "Mais informações › Executar assim mesmo"). O SignPath Foundation (certificado grátis para open source) **recusou** o pedido em 20/11/2026 por falta de visibilidade pública (estrelas, forks, menções externas); dá para pedir de novo quando o projeto crescer. As alternativas são pagas (assinatura SignPath, Certum Open Source, Azure Artifact Signing).
+
 ## Próximos passos
 
 1. Testar os pacotes Linux e macOS em máquinas reais. 2. Validar em console real os itens acima. 3. Remover `legacy/` quando não for mais útil.
