@@ -6,6 +6,8 @@ Original version by Victor. Continues the project of SvenGDK.
 Requirements
   - Windows 10 or 11
   - Nothing else: the .NET runtime is included, just run the .exe
+  - The app is not code-signed: if Windows shows "Windows protected your PC",
+    choose "More info" and then "Run anyway".
 
 Contents
   PS Classics fPKG Builder.exe   The app: creates PS1, PS2 and PSP fake packages for PS4/PS5.
